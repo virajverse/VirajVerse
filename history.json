@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-11-30",
+    "story": "I am currently coding, learning new technologies, and building open-source projects!"
+  },
+  {
     "date": "2026-11-29",
     "story": "I spun up a new branch to advance work on my Salary Calculator while pushing a series of rapid updates to drive development forward on the New Taliyo Marketplace app."
   },
@@ -194,9 +198,5 @@
   {
     "date": "2026-11-03",
     "story": "I pushed continuous updates across DocuVerse, company-autopilot, and the centralized blog platform, executing rapid iterations across multiple active codebases. It was a high-momentum session focused on advancing core functionality and shipping steady improvements across my key projects."
-  },
-  {
-    "date": "2026-11-02",
-    "story": "I am currently coding, learning new technologies, and building open-source projects!"
   }
 ]
