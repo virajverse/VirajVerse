@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-17",
+    "story": "I am currently coding, learning new technologies, and building open-source projects!"
+  },
+  {
+    "date": "2026-12-17",
     "story": "I focused on shipping iterative improvements across my active projects, pushing key updates to DocuVerse, my speech processing tools, and the code-typing platform while refining my personal portfolio and centralized blog platform."
   },
   {
@@ -194,9 +198,5 @@
   {
     "date": "2026-11-15",
     "story": "Over the last few hours, I maintained high development velocity with a series of focused updates and iterations across DocuVerse and company-autopilot. These continuous pushes advanced core workflows and reinforced the codebases across both platforms."
-  },
-  {
-    "date": "2026-11-14",
-    "story": "I am currently coding, learning new technologies, and building open-source projects!"
   }
 ]
